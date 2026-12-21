@@ -46,7 +46,7 @@ From streaming live market data to orchestrating autonomous AI agents, I enjoy s
 
 ## Professional Summary
 
-I'm a **Full Stack Software Engineer with 3+ years of experience** designing and developing production applications using **React.js, Next.js, Node.js, TypeScript, PostgreSQL, and AWS**.
+I'm a **Full Stack Software Engineer with 8+ years of experience** designing and developing production applications using **React.js, Next.js, Node.js, TypeScript, PostgreSQL, and AWS**.
 
 One of my most relevant projects is [**StockyFly**](https://www.stockyfly.com/), a real-time stock market analytics and trading intelligence platform where I worked on live market feeds, streaming price updates, trading signals, and responsive multi-chart watchlists.
 
